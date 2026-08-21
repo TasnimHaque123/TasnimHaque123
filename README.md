@@ -1,5 +1,10 @@
 <h1 align="center">Hi 👋, I'm Tasnim Haque Ankhi</h1>
+
 <h3 align="center">IoT & Software Enthusiast | AI/ML & Cloud Explorer | Tech Researcher & Creator</h3>
+
+<div align="center">
+<img src="https://cdni.iconscout.com/illustration/premium/thumb/female-developer-working-on-laptop-while-drinking-coffee-5698642-4759515.png" width="380px" alt="Girl coding and drinking coffee" />
+</div>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=tsnimhaque123&label=Profile%20views&color=0e75b6&style=flat" alt="tsnimhaque123" /> </p>
 
