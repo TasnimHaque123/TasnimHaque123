@@ -1,5 +1,4 @@
 <h1 align="center">Hi 👋, I'm Tasnim Haque Ankhi</h1>
-
 <h3 align="center">IoT & Software Enthusiast | AI/ML & Cloud Explorer | Tech Researcher & Creator</h3>
 
 <div align="center">
